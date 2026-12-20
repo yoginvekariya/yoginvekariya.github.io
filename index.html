@@ -45,6 +45,15 @@ h2{font-size:clamp(34px,4.6vw,58px);margin-bottom:48px}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#d9d6ce;border:1px solid #d9d6ce}.tiles div{background:#fff;padding:12px}.tiles b{display:block;font-size:22px;font-weight:600}.tiles span{font-size:12px;color:var(--grey)}
 .note{font-size:12px;color:var(--grey);margin-top:14px}
 .small{grid-template-columns:1fr;gap:0;justify-items:start}
+.phone{align-self:center;justify-self:center;width:100%;max-width:330px}.phone .note{text-align:center;color:var(--mute)}
+.screen{background:linear-gradient(170deg,#141c26,#0f0e0d);border:1px solid #33404f;border-radius:30px;padding:30px 24px 24px;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:rotate(-1.5deg)}
+.screen .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}.screen .big{display:block;font-size:38px;font-weight:500;letter-spacing:-.03em;margin:2px 0 8px}.screen svg{width:100%;margin-bottom:12px}
+.row2{display:flex;align-items:center;gap:10px;font-size:14px;padding:8px 0;border-top:1px solid #262f3a}.row2 i{width:9px;height:9px;border-radius:2px}.row2 em{margin-left:auto;font:500 14px "Inter Tight",sans-serif;color:var(--ink)}
+.ask{margin-top:14px;background:#1d2733;border-radius:12px;padding:12px 14px;font-size:14px}.ask span{display:block;font-size:12px;color:var(--sky);margin-top:3px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:36px;display:flex;flex-direction:column;align-items:flex-start;transition:.25s}.mini:hover{border-color:#4a4439;transform:translateY(-3px)}
+.mini h3{font-size:30px;margin:16px 0 12px}.mini p{color:var(--mute);margin-bottom:18px}.mini .chips,.mini .btn{margin-top:auto;margin-bottom:0}
+.icon{width:58px;height:58px;border-radius:14px;background:rgba(140,203,242,.12);display:grid;place-items:center;margin-bottom:22px}.icon svg{width:30px;height:30px;fill:none;stroke:var(--sky);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
 .light{background:var(--paper);color:var(--dark)}.light .kicker{color:#1f6fa8}
 .role{display:grid;grid-template-columns:230px 1fr;gap:36px;border-top:1px solid #d5d1c8;padding:34px 0}
 .role time{font-size:14px;color:var(--grey)}.role h3{font-size:26px;margin-bottom:12px}.role ul{padding-left:18px;color:#3d3a34}.role h5{font-size:15px;margin:18px 0 6px}.role .span{color:var(--grey);font-size:15px}.role li{margin-bottom:6px}
@@ -56,7 +65,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(
 @keyframes up{from{opacity:.2;transform:translateY(18px)}to{opacity:1;transform:none}}
 @supports (animation-timeline:view()){.project,.role{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
-@media (max-width:820px){nav ul{display:none}.stats{grid-template-columns:1fr 1fr}.stats div{padding-left:16px!important}.project,.role,.grid{grid-template-columns:1fr}.project{padding:26px}section{padding:70px 0}}
+@media (max-width:820px){nav ul{display:none}.stats{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr}.mini{padding:26px}.stats div{padding-left:16px!important}.project,.role,.grid{grid-template-columns:1fr}.project{padding:26px}section{padding:70px 0}}
 </style>
 </head>
 <body>
@@ -102,27 +111,45 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(
     </div>
   </article>
 
-  <article class="project small">
-    <span class="tag live">● LIVE</span>
-    <h3>Reva</h3>
-    <p>A read-only money app for families in India. It brings mutual funds, stocks and other assets into one net worth figure, and its assistant answers from the family's own statements, showing the source.</p>
-    <p><b style="color:var(--ink)">My role:</b> product owner, end to end.</p>
-    <a class="btn" href="https://revamoney.xyz" target="_blank" rel="noopener">Visit Reva</a>
+  <article class="project">
+    <div class="phone" role="img" aria-label="Illustration of a family net worth screen, with sample figures">
+      <div class="screen">
+        <span class="lbl">Family net worth</span>
+        <b class="big">₹2.48 Cr</b>
+        <svg viewBox="0 0 240 70" aria-hidden="true"><path d="M0 58 L30 52 60 55 90 40 120 44 150 30 180 33 210 18 240 10" fill="none" stroke="#8ccbf2" stroke-width="2.5"/><path d="M0 58 L30 52 60 55 90 40 120 44 150 30 180 33 210 18 240 10 V70 H0Z" fill="#8ccbf2" opacity=".12"/></svg>
+        <div class="row2"><i style="background:#8ccbf2"></i>Mutual funds<em>46%</em></div>
+        <div class="row2"><i style="background:#c3a8ea"></i>Stocks<em>22%</em></div>
+        <div class="row2"><i style="background:#f0c36b"></i>FDs and gold<em>32%</em></div>
+        <div class="ask">How much is maturing this year?<span>Answered from your statements ↗</span></div>
+      </div>
+      <div class="note">Illustration with sample figures.</div>
+    </div>
+    <div>
+      <span class="tag live">● LIVE</span>
+      <h3>Reva</h3>
+      <p>A read-only money app for families in India. It brings mutual funds, stocks and other assets into one net worth figure, and its assistant answers from the family's own statements, showing the source.</p>
+      <p><b style="color:var(--ink)">My role:</b> product owner, end to end.</p>
+      <div class="chips"><span>Product ownership</span><span>Consumer fintech</span><span>AI assistant</span></div>
+      <a class="btn" href="https://revamoney.xyz" target="_blank" rel="noopener">Visit Reva</a>
+    </div>
   </article>
 
-  <article class="project small">
-    <span class="tag">BUILT WITH CLAUDE CODE</span>
-    <h3>Finance bot on Telegram</h3>
-    <p>A personal assistant that sends an Indian market summary every morning, with top posts from my investing community, and answers finance questions by searching the web.</p>
-    <div class="chips"><span>Python</span><span>Gemini 2.5 Flash</span><span>Google Search grounding</span><span>Scheduled jobs</span><span>Oracle Cloud</span></div>
-  </article>
-
-  <article class="project small">
-    <span class="tag">WRITING AND COMMUNITY</span>
-    <h3>A Small Shift</h3>
-    <p>Writing on AI, economics and markets. I also built and moderate a personal-finance community that grew to 5.1k members, with hosted AMAs.</p>
-    <a class="btn" href="https://asmallshift.substack.com">Read on Substack</a>
-  </article>
+  <div class="pair">
+    <article class="mini">
+      <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 4 3 11.2l5.6 2 2 5.8 3.2-3.8 4.8 3.6L21 4Z M8.6 13.2 21 4 10.6 19"/></svg></div>
+      <span class="tag">BUILT WITH CLAUDE CODE</span>
+      <h3>Finance bot on Telegram</h3>
+      <p>Sends an Indian market summary every morning, with top posts from my investing community, and answers finance questions by searching the web.</p>
+      <div class="chips"><span>Python</span><span>Gemini 2.5 Flash</span><span>Google Search</span><span>Oracle Cloud</span></div>
+    </article>
+    <article class="mini">
+      <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-4.6L16.4 4.2a2 2 0 0 1 2.8 0l.6.6a2 2 0 0 1 0 2.8L8.6 18.8 4 20Z M14.5 6.1l3.4 3.4"/></svg></div>
+      <span class="tag">WRITING AND COMMUNITY</span>
+      <h3>A Small Shift</h3>
+      <p>Writing on AI, economics and markets. I also built and moderate a personal-finance community that grew to 5.1k members, with hosted AMAs.</p>
+      <a class="btn" href="https://asmallshift.substack.com" target="_blank" rel="noopener">Read on Substack</a>
+    </article>
+  </div>
 </div></section>
 
 <section id="experience" class="light"><div class="wrap">
