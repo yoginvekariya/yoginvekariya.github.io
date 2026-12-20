@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Yogin Vekariya, AI and LLM product owner. Projects, experience and skills.">
+<title>Yogin Vekariya · AI &amp; LLM product owner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0c0b;--card:#171512;--ink:#f1ede4;--mute:#a49e93;--line:#2b2823;--sky:#8ccbf2;--paper:#f3f1ec;--dark:#161513;--grey:#66625a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,12,11,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px;gap:16px}
+nav b{font-weight:600}nav b:before{content:"";display:inline-block;width:10px;height:17px;background:var(--sky);margin-right:9px;vertical-align:-3px}
+nav ul{display:flex;gap:26px;list-style:none;font-size:15px;color:var(--mute)}nav ul a:hover{color:var(--ink)}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1.05}
+em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--sky);letter-spacing:-.01em}
+.hero{padding:110px 0 70px;background:radial-gradient(700px 380px at 85% 10%,rgba(140,203,242,.16),transparent 70%)}
+.where{font-size:14px;color:var(--mute);margin-bottom:26px}
+h1{font-size:clamp(44px,7.4vw,98px);max-width:14ch;animation:up .7s ease both}
+.hero p.sub{max-width:56ch;color:var(--mute);font-size:19px;margin:28px 0 36px}
+.btn{display:inline-block;padding:14px 24px;border:1px solid var(--line);border-radius:4px;font-weight:500;margin:0 12px 12px 0;transition:.2s}
+.btn.main{background:var(--sky);border-color:var(--sky);color:#0b2236}.btn:hover{transform:translateY(-2px);border-color:var(--sky)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:30px 22px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0;padding-left:0}
+.stats strong{display:block;font-size:38px;font-weight:500;letter-spacing:-.03em}.stats span{font-size:14px;color:var(--mute);line-height:1.45;display:block}
+section{padding:100px 0}
+.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:14px}
+h2{font-size:clamp(34px,4.6vw,58px);margin-bottom:48px}
+.project{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:44px;margin-bottom:24px;transition:.25s}
+.project:hover{border-color:#4a4439}
+.project h3{font-size:46px;margin:6px 0 16px}.project p{color:var(--mute);margin-bottom:18px}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;color:var(--mute);letter-spacing:.06em}
+.tag.live{color:#8fe3a8;border-color:#2e5a3c}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}.chips span{font-size:13px;border:1px solid var(--line);padding:3px 10px;border-radius:4px;color:var(--mute)}
+.brief{background:var(--paper);color:var(--dark);border-radius:8px;padding:28px;align-self:center;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:rotate(1.2deg)}
+.brief h4{font-size:24px;font-weight:600;letter-spacing:-.02em;border-bottom:1px solid var(--dark);padding-bottom:10px}
+.brief small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);margin:18px 0 8px}
+.flag{border-left:3px solid #1f6fa8;padding-left:12px;font-size:15px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#d9d6ce;border:1px solid #d9d6ce}.tiles div{background:#fff;padding:12px}.tiles b{display:block;font-size:22px;font-weight:600}.tiles span{font-size:12px;color:var(--grey)}
+.note{font-size:12px;color:var(--grey);margin-top:14px}
+.small{grid-template-columns:1fr;gap:0;justify-items:start}
+.light{background:var(--paper);color:var(--dark)}.light .kicker{color:#1f6fa8}
+.role{display:grid;grid-template-columns:230px 1fr;gap:36px;border-top:1px solid #d5d1c8;padding:34px 0}
+.role time{font-size:14px;color:var(--grey)}.role h3{font-size:26px;margin-bottom:12px}.role ul{padding-left:18px;color:#3d3a34}.role h5{font-size:15px;margin:18px 0 6px}.role .span{color:var(--grey);font-size:15px}.role li{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d5d1c8;border:1px solid #d5d1c8}
+.grid div{background:var(--paper);padding:26px}.grid h3{font-size:19px;margin-bottom:10px}.grid p{font-size:15px;color:var(--grey)}
+.contact h2{font-size:clamp(46px,8vw,104px);margin-bottom:34px}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--mute)}
+.todo{background:#f7d774;color:#3a2c00;padding:0 6px;border-radius:3px;font-size:.85em}
+@keyframes up{from{opacity:.2;transform:translateY(18px)}to{opacity:1;transform:none}}
+@supports (animation-timeline:view()){.project,.role{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+@media (max-width:820px){nav ul{display:none}.stats{grid-template-columns:1fr 1fr}.stats div{padding-left:16px!important}.project,.role,.grid{grid-template-columns:1fr}.project{padding:26px}section{padding:70px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Yogin Vekariya</b><ul><li><a href="#work">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="where">Mumbai, India · Senior Product Manager / Product Owner, AI &amp; LLM Products</div>
+  <h1>I build AI products people can <em>trust.</em></h1>
+  <p class="sub">Product owner with 7+ years on enterprise platforms, most recently in wealth tech. I own an LLM tool used by 600 people, from first use case to evals and rollout. An engineer by training, with finance depth from the CFA Program and SPJIMR.</p>
+  <a class="btn main" href="#work">See my work</a>
+  <a class="btn" href="https://linkedin.com/in/yoginvekariya">LinkedIn</a>
+  <a class="btn" href="mailto:yogin439@gmail.com">Email me</a>
+</div></header>
+
+<div class="wrap"><div class="stats">
+  <div><strong>600</strong><span>users of the LLM tool I own, scaled from a 40-person beta, with 95% adoption</span></div>
+  <div><strong>₹6,000 Cr</strong><span>flagged as at risk by a churn model I shipped as product owner</span></div>
+  <div><strong>97.3%</strong><span>of onboarding went digital in the first year</span></div>
+  <div><strong>8h → 2h</strong><span>proposal turnaround, with a tool I built from zero</span></div>
+</div></div>
+
+<section id="work"><div class="wrap">
+  <div class="kicker">Projects</div>
+  <h2>Things I have <em>built.</em></h2>
+
+  <article class="project">
+    <div>
+      <span class="tag live">● LIVE</span>
+      <h3>Akash</h3>
+      <p>An assistant that prepares a relationship manager for a client meeting. The model writes the words; code supplies every number from data with a source.</p>
+      <p><b style="color:var(--ink)">Built with eval-driven development.</b> A fixed question set showed what broke and guided each round of fixes; a held-out set, run once, checked the result honestly.</p>
+      <p><b>54 of 61</b> on the questions it was built against, <b>14 of 18</b> on new ones, and <b>21 of 21</b> attempts to trick it. The misses are shown in the app.</p>
+      <div class="chips"><span>Python</span><span>AWS Bedrock</span><span>Retrieval</span><span>Eval-driven development</span><span>Spending limits</span><span>DynamoDB</span></div>
+      <a class="btn main" href="https://akashai.streamlit.app/" target="_blank" rel="noopener">Try the live demo</a>
+    </div>
+    <div class="brief">
+      <h4>Dhruv Malhotra</h4>
+      <small>Know first</small>
+      <div class="flag">Portfolio return of 4.39% is 3.73 pp behind its benchmark (8.12%).</div>
+      <small>Numbers</small>
+      <div class="tiles"><div><span>Portfolio</span><b>₹66.97 crore</b></div><div><span>Equity</span><b>54.1%</b></div><div><span>Debt</span><b>39.3%</b></div><div><span>Liquidity</span><b>9.7%</b></div></div>
+      <div class="note">From the demo. The client is fictional.</div>
+    </div>
+  </article>
+
+  <article class="project small">
+    <span class="tag">WRITING AND COMMUNITY</span>
+    <h3>A Small Shift</h3>
+    <p>Writing on AI, economics and markets. I also built and moderate a personal-finance community that grew to 5.1k members, with hosted AMAs.</p>
+    <a class="btn" href="https://asmallshift.substack.com">Read on Substack</a>
+  </article>
+</div></section>
+
+<section id="experience" class="light"><div class="wrap">
+  <div class="kicker">Experience</div>
+  <h2>Where I have <em style="color:#1f6fa8">done it.</em></h2>
+
+  <div class="role"><time>Apr 2024 – now<br>360 ONE WAM</time><div>
+    <h3>Senior Vice President, Product Owner (CRM &amp; AI Centre of Excellence)</h3>
+    <p class="span">SVP since April 2026, Vice President before that. I lead 2 direct reports and a 15+ developer team.</p>
+    <h5>COMPASS, the firm's LLM tool</h5>
+    <ul>
+      <li>Own it end to end: use cases, features, architecture with Tech (retrieval on AWS Bedrock) and the evaluation framework used for acceptance testing.</li>
+      <li>Owned the security case for launch: data residency, model choice and controls against data leaving the firm.</li>
+      <li>Won "Best Use of AI in Asset &amp; Wealth Management" at Global Fintech Fest 2026.</li>
+    </ul>
+    <h5>Analytics and CRM</h5>
+    <ul>
+      <li>Shipped a churn-risk model with plain reasons that relationship managers can act on; used by 300 of them.</li>
+      <li>Rebuilt the CRM around one view of each client family, and built connection intelligence for prospecting.</li>
+    </ul></div></div>
+  <div class="role"><time>Jul 2022 – Apr 2024<br>360 ONE WAM</time><div>
+    <h3>Associate Vice President, Digital Transformation</h3>
+    <ul>
+      <li>Led assisted digital onboarding for ultra-high-net-worth families, an industry first for paperless non-individual and joint-holder accounts.</li>
+      <li>Cut onboarding turnaround by 33%.</li>
+      <li>Co-ran a transformation programme across CRM, onboarding and proposal platforms.</li>
+    </ul></div></div>
+  <div class="role"><time>Oct 2020 – Jul 2022<br>360 ONE WAM</time><div>
+    <h3>Senior Manager, Digital Transformation</h3>
+    <ul>
+      <li>Built a proposal tool from zero, the first in the industry to calculate post-tax returns; scaled to 2,000+ proposals a year.</li>
+    </ul></div></div>
+  <div class="role"><time>May 2019 – Oct 2020<br>360 ONE WAM</time><div>
+    <h3>Senior Manager, Portfolio Specialist</h3>
+    <ul><li>Portfolio advice for key ultra-high-net-worth clients.</li></ul></div></div>
+</div></section>
+
+<section id="skills" class="light" style="padding-top:0"><div class="wrap">
+  <div class="kicker">Skills</div>
+  <h2>What I <em style="color:#1f6fa8">bring.</em></h2>
+  <div class="grid">
+    <div><h3>AI and ML</h3><p>AI product management, eval-driven development, retrieval (RAG), AWS Bedrock, model selection, explainability, churn prediction</p></div>
+    <div><h3>Product</h3><p>Roadmap, epics and user stories, backlog prioritisation, user interviews, personas, scrum</p></div>
+    <div><h3>Wealth domain</h3><p>UHNI and HNI, CRM, digital onboarding, portfolio analytics, capital markets</p></div>
+    <div><h3>Governance</h3><p>AI governance, data residency, SEBI and RBI regulatory compliance</p></div>
+    <div><h3>Tools</h3><p>Claude Code, AWS Bedrock, JIRA, Excel and VBA</p></div>
+    <div><h3>Hands-on</h3><p>Built a local RAG prototype; I prototype product ideas with LLMs and Claude Code.</p></div>
+  </div>
+</div></section>
+
+<section id="education" class="light" style="padding-top:0"><div class="wrap">
+  <div class="kicker">Education</div>
+  <h2>How I <em style="color:#1f6fa8">got here.</em></h2>
+  <div class="role"><time>2017 – 2019</time><div><h3>PGDM (MBA), Finance, SPJIMR Mumbai</h3><ul><li>Including the Cornell Global Immersion.</li></ul></div></div>
+  <div class="role"><time>2017</time><div><h3>B.Tech, Production Engineering</h3><ul><li>Gold medal, first rank in engineering at Gujarat Technological University. INSPIRE Scholar.</li></ul></div></div>
+  <div class="role"><time>Certifications</time><div><ul><li>CFA Program: all three levels cleared, first attempt</li><li>AWS Certified Cloud Practitioner</li><li>AWS Certified AI Practitioner</li><li>Claude Code in Action, Anthropic</li><li>AI Product Management Specialization, Duke University</li><li>Product Analytics, Product School</li><li>NISM Investment Adviser X-A and X-B</li></ul></div></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="kicker">Contact</div>
+  <h2>Let's <em>talk.</em></h2>
+  <a class="btn main" href="mailto:yogin439@gmail.com">yogin439@gmail.com</a>
+  <a class="btn" href="https://linkedin.com/in/yoginvekariya">LinkedIn</a>
+</div></section>
+<footer><div class="wrap">© 2026 Yogin Vekariya · Views are my own.</div></footer>
+</body>
+</html>
